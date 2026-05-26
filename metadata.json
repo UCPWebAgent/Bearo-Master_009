@@ -1,0 +1,11 @@
+{
+  "name": "Bearo-Master_009",
+  "description": "009 Changeable name No 11 Labs Long-term Retention working Gallery-mem",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
